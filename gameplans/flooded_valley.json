@@ -1,0 +1,932 @@
+{
+  "map": "flooded_valley",
+  "difficulty": "hard",
+  "mode": "impoppable",
+  "rounds": {
+    "6": [
+      {
+        "action": "place",
+        "tower": "sub",
+        "pos": [
+          0.5188,
+          0.2165
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "sub",
+        "pos": [
+          0.5262,
+          0.7165
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5188,
+          0.2
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5262,
+          0.7155
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "action": "start"
+      }
+    ],
+    "10": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.4953,
+          0.7135
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "14": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.51,
+          0.7235
+        ],
+        "paths": [
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "16": [
+      {
+        "action": "place",
+        "tower": "farm",
+        "pos": [
+          0.3287,
+          0.401
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.3319,
+          0.388
+        ],
+        "paths": [
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "20": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.5334,
+          0.651
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.3581,
+          0.408
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5363,
+          0.659
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.3466,
+          0.3945
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "27": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5375,
+          0.6265
+        ],
+        "paths": [
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "28": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.3178,
+          0.3895
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "30": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5175,
+          0.7125
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "32": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5231,
+          0.211
+        ],
+        "paths": [
+          2,
+          0,
+          2
+        ]
+      }
+    ],
+    "34": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.555,
+          0.2585
+        ]
+      }
+    ],
+    "35": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5503,
+          0.2775
+        ],
+        "paths": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "37": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.5641,
+          0.601
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.5872,
+          0.5435
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5616,
+          0.5805
+        ],
+        "paths": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5894,
+          0.5155
+        ],
+        "paths": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "39": [
+      {
+        "action": "place",
+        "tower": "sub",
+        "pos": [
+          0.5278,
+          0.7905
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5256,
+          0.797
+        ],
+        "paths": [
+          2,
+          0,
+          3
+        ]
+      }
+    ],
+    "40": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.5831,
+          0.479
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5813,
+          0.444
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      }
+    ],
+    "41": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.5794,
+          0.4115
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5756,
+          0.3805
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      }
+    ],
+    "44": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.5719,
+          0.3485
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.575,
+          0.3255
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      }
+    ],
+    "45": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6012,
+          0.2875
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6188,
+          0.3565
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6225,
+          0.4345
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.605,
+          0.2665
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6188,
+          0.3565
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6225,
+          0.4345
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      }
+    ],
+    "48": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5281,
+          0.7955
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5212,
+          0.691
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "50": [
+      {
+        "action": "place",
+        "tower": "sub",
+        "pos": [
+          0.4769,
+          0.179
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.4769,
+          0.179
+        ],
+        "paths": [
+          4,
+          2,
+          0
+        ]
+      }
+    ],
+    "51": [
+      {
+        "action": "place",
+        "tower": "sub",
+        "pos": [
+          0.5709,
+          0.796
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5709,
+          0.796
+        ],
+        "paths": [
+          2,
+          0,
+          4
+        ]
+      }
+    ],
+    "52": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.3344,
+          0.3485
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "53": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.5884,
+          0.657
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6128,
+          0.602
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6281,
+          0.501
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6534,
+          0.5685
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6484,
+          0.286
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5884,
+          0.657
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6128,
+          0.602
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6281,
+          0.501
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6547,
+          0.548
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6484,
+          0.286
+        ],
+        "paths": [
+          0,
+          0,
+          3
+        ]
+      }
+    ],
+    "56": [
+      {
+        "action": "place",
+        "tower": "boat",
+        "pos": [
+          0.6009,
+          0.747
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "sub",
+        "pos": [
+          0.5456,
+          0.8415
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6069,
+          0.726
+        ],
+        "paths": [
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5456,
+          0.8415
+        ],
+        "paths": [
+          4,
+          2,
+          0
+        ]
+      }
+    ],
+    "60": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6012,
+          0.74
+        ],
+        "paths": [
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "63": [
+      {
+        "action": "place",
+        "tower": "farm",
+        "pos": [
+          0.2094,
+          0.4045
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.2094,
+          0.4045
+        ],
+        "paths": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "66": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6091,
+          0.5865
+        ],
+        "paths": [
+          0,
+          0,
+          2
+        ]
+      }
+    ],
+    "68": [
+      {
+        "action": "place",
+        "tower": "ice",
+        "pos": [
+          0.6262,
+          0.7915
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6262,
+          0.7915
+        ],
+        "paths": [
+          0,
+          3,
+          1
+        ]
+      }
+    ],
+    "69": [
+      {
+        "action": "place",
+        "tower": "village",
+        "pos": [
+          0.6531,
+          0.724
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6531,
+          0.724
+        ],
+        "paths": [
+          2,
+          3,
+          0
+        ]
+      }
+    ],
+    "72": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5359,
+          0.8045
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "73": [
+      {
+        "action": "place",
+        "tower": "alch",
+        "pos": [
+          0.5584,
+          0.665
+        ]
+      },
+      {
+        "action": "place",
+        "tower": "ace",
+        "pos": [
+          0.7125,
+          0.8125
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5578,
+          0.6675
+        ],
+        "paths": [
+          4,
+          0,
+          1
+        ]
+      }
+    ],
+    "75": [
+      {
+        "action": "upgrade",
+        "pos": [
+          0.7116,
+          0.8125
+        ],
+        "paths": [
+          2,
+          0,
+          4
+        ]
+      }
+    ],
+    "80": [
+      {
+        "action": "place",
+        "tower": "alch",
+        "pos": [
+          0.5916,
+          0.854
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.7181,
+          0.814
+        ],
+        "paths": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "87": [
+      {
+        "action": "place",
+        "tower": "alch",
+        "pos": [
+          0.5913,
+          0.8465
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5913,
+          0.8465
+        ],
+        "paths": [
+          5,
+          0,
+          1
+        ]
+      }
+    ],
+    "92": [
+      {
+        "action": "place",
+        "tower": "boomer",
+        "pos": [
+          0.6006,
+          0.6155
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5941,
+          0.594
+        ],
+        "paths": [
+          2,
+          0,
+          5
+        ]
+      }
+    ],
+    "95": [
+      {
+        "action": "place",
+        "tower": "sniper",
+        "pos": [
+          0.6503,
+          0.891
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.6503,
+          0.891
+        ],
+        "paths": [
+          5,
+          2,
+          0
+        ]
+      }
+    ],
+    "98": [
+      {
+        "action": "place",
+        "tower": "ice",
+        "pos": [
+          0.5759,
+          0.095
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5759,
+          0.095
+        ],
+        "paths": [
+          0,
+          3,
+          1
+        ]
+      }
+    ],
+    "99": [
+      {
+        "action": "place",
+        "tower": "spike",
+        "pos": [
+          0.5272,
+          0.1545
+        ]
+      },
+      {
+        "action": "upgrade",
+        "pos": [
+          0.5272,
+          0.1735
+        ],
+        "paths": [
+          5,
+          2,
+          0
+        ]
+      }
+    ]
+  }
+}
